@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ImagnDraw (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ImagnDraw (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
